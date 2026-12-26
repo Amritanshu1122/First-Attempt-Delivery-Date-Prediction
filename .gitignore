@@ -1,0 +1,26 @@
+# Data and generated files
+data/
+outputs/
+submission/
+report/
+charts/
+*.csv
+*.xlsx
+*.json
+*.log
+
+# Environment and credentials
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Editor files
+.vscode/
+.idea/*.zip
+*.jsonl
+
+*.zip
+*.jsonl
