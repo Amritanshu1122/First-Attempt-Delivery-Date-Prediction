@@ -1,96 +1,142 @@
-**# First Attempt Delivery Date Prediction**
+# First Attempt Delivery Date Prediction
 
+## Project Overview
 
+An end-to-end machine learning pipeline designed to predict the first delivery attempt date of shipments using historical shipment information, courier performance and tracking events.
 
-**## Project Overview**
+The project focuses on improving delivery date estimation through data preprocessing, exploratory data analysis, feature engineering and predictive modelling.
 
+## Project Objectives
 
+- Predict the first delivery attempt date of shipments.
+- Analyse courier performance and delivery patterns.
+- Identify and resolve data quality issues.
+- Process and consolidate multiple tracking data sources.
+- Evaluate and improve prediction accuracy.
 
-**An end-to-end machine learning pipeline designed to predict the first delivery attempt date of shipments using shipment details, courier performance and tracking events.**
+## Key Features
 
+- Data cleaning and validation
+- Duplicate detection and removal
+- API response parsing
+- Webhook event processing
+- Tracking event consolidation
+- Missing timestamp recovery
+- Shipment chronology validation
+- Exploratory data analysis
+- Feature engineering
+- Machine learning model development
+- Model calibration and evaluation
+- Final delivery date prediction
 
+## Technology Stack
 
-**## Key Features**
+| Technology | Purpose |
+|---|---|
+| Python | Core programming |
+| Pandas | Data processing and analysis |
+| NumPy | Numerical computations |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Machine learning |
+| Joblib | Model serialization |
+| Git and GitHub | Version control |
 
+## Machine Learning Models
 
+The project implements and evaluates multiple predictive approaches, including:
 
-**- Data cleaning and validation**
+- Statistical baseline models
+- Ridge Regression
+- Gradient Boosting Regressor
+- Calibrated prediction models
 
-**- API response parsing**
+## Project Workflow
 
-**- Webhook event processing**
+1. Data inspection and quality assessment
+2. Data cleaning and standardization
+3. API and webhook processing
+4. Tracking data integration
+5. Timestamp recovery and validation
+6. Exploratory data analysis
+7. Feature engineering
+8. Model training and evaluation
+9. Model calibration
+10. Final prediction generation
 
-**- Cross-source tracking analysis**
+## Project Structure
 
-**- Missing timestamp recovery**
+```text
+First-Attempt-Delivery-Date-Prediction/
+├── 01_data_inspection.py
+├── 02*.py    # Data cleaning and validation
+├── 03*.py    # API processing
+├── 04*.py    # Webhook processing
+├── 05*.py    # Tracking data integration
+├── 06*.py    # Date recovery and validation
+├── 07*.py    # Target preparation
+├── 08*.py    # Exploratory data analysis
+├── 09*.py    # Feature engineering and modelling
+├── 10_generate_final_predictions.py
+├── 11_export_final_deliverables.py
+├── main.py
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
 
-**- Exploratory data analysis**
+## Installation
 
-**- Feature engineering**
+Clone the repository:
 
-**- Machine learning model development**
+```bash
+git clone https://github.com/Amritanshu1122/First-Attempt-Delivery-Date-Prediction.git
+cd First-Attempt-Delivery-Date-Prediction
+```
 
-**- Model calibration and validation**
+Install the required dependencies:
 
-**- Delivery date prediction**
+```bash
+pip install -r requirements.txt
+```
 
+Once compatible input datasets are available, execute the pipeline:
 
+```bash
+python main.py
+```
 
-**## Technologies Used**
+## Data Availability
 
+Input datasets and generated outputs are not included in this repository. Compatible public or synthetic datasets are required to execute the complete pipeline.
 
+## Business Applications
 
-**- Python**
+- Logistics and supply chain analytics
+- Estimated delivery date prediction
+- Courier performance evaluation
+- Operational efficiency improvement
+- Customer delivery experience optimization
+- Data-driven logistics decision-making
 
-**- Pandas**
+## Skills Demonstrated
 
-**- Machine Learning**
+- Python programming
+- Data analytics
+- Data preprocessing
+- Exploratory data analysis
+- Machine learning
+- Feature engineering
+- API data processing
+- Predictive modelling
+- Business problem-solving
 
-**- Git and GitHub**
+## Project Background
 
+Originally developed as part of a technical assessment focused on logistics analytics and delivery date estimation.
 
-
-**## Project Workflow**
-
-
-
-**1. Data inspection**
-
-**2. Data cleaning**
-
-**3. API and webhook processing**
-
-**4. Tracking event consolidation**
-
-**5. Exploratory data analysis**
-
-**6. Feature engineering**
-
-**7. Model training and evaluation**
-
-**8. Final predictions**
-
-
-
-**## Data Availability**
-
-
-
-**Original assignment datasets and generated outputs are excluded for confidentiality. A synthetic dataset is required to demonstrate the complete pipeline.**
-
-
-
-**## Project Background**
-
-
-
-**Originally developed as part of a technical take-home assignment.**
-
-
-
-**## Author**
-
-
+## Author
 
 **Amritanshu Mishra**
 
+[GitHub Profile](https://github.com/Amritanshu1122)
